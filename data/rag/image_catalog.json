@@ -1,0 +1,115 @@
+[
+  {
+    "knowledge_key": "doc__1-jpg.txt",
+    "image_path": "C:\\Users\\Home\\Desktop\\Уроки ПРОЕКТЫ дз\\PEm09\\Рабочий\\4-9\\data\\documents\\1.jpg",
+    "source_name": "1.jpg",
+    "source_type": "local_document_image",
+    "title": "1",
+    "page_url": null,
+    "alt_text": "",
+    "search_text": "1 1.jpg 1 Источник: 1.jpg Автоматическое распознавание изображения временно недоступно. Источник: 1.jpg | 1.jpg Тип: local_document Источник: 1.jpg Автоматическое распознавание изображения временно недоступно.",
+    "keywords": [
+      "jpg",
+      "источник",
+      "автоматическое",
+      "распознавание",
+      "изображения",
+      "временно",
+      "недоступно",
+      "тип",
+      "local",
+      "document"
+    ]
+  },
+  {
+    "knowledge_key": "doc__2-jpg.txt",
+    "image_path": "C:\\Users\\Home\\Desktop\\Уроки ПРОЕКТЫ дз\\PEm09\\Рабочий\\4-9\\data\\documents\\2.jpg",
+    "source_name": "2.jpg",
+    "source_type": "local_document_image",
+    "title": "2",
+    "page_url": null,
+    "alt_text": "",
+    "search_text": "2 2.jpg 2 Источник: 2.jpg Автоматическое распознавание изображения временно недоступно. Источник: 2.jpg | 2.jpg Тип: local_document Источник: 2.jpg Автоматическое распознавание изображения временно недоступно.",
+    "keywords": [
+      "jpg",
+      "источник",
+      "автоматическое",
+      "распознавание",
+      "изображения",
+      "временно",
+      "недоступно",
+      "тип",
+      "local",
+      "document"
+    ]
+  },
+  {
+    "knowledge_key": "doc__3-jpg.txt",
+    "image_path": "C:\\Users\\Home\\Desktop\\Уроки ПРОЕКТЫ дз\\PEm09\\Рабочий\\4-9\\data\\documents\\3.jpg",
+    "source_name": "3.jpg",
+    "source_type": "local_document_image",
+    "title": "3",
+    "page_url": null,
+    "alt_text": "",
+    "search_text": "3 3.jpg 3 Источник: 3.jpg Автоматическое распознавание изображения временно недоступно. Источник: 3.jpg | 3.jpg Тип: local_document Источник: 3.jpg Автоматическое распознавание изображения временно недоступно.",
+    "keywords": [
+      "jpg",
+      "источник",
+      "автоматическое",
+      "распознавание",
+      "изображения",
+      "временно",
+      "недоступно",
+      "тип",
+      "local",
+      "document"
+    ]
+  },
+  {
+    "knowledge_key": "doc__jpeg.txt",
+    "image_path": "C:\\Users\\Home\\Desktop\\Уроки ПРОЕКТЫ дз\\PEm09\\Рабочий\\4-9\\data\\documents\\ПОКАЗАНИЯ.jpeg",
+    "source_name": "ПОКАЗАНИЯ.jpeg",
+    "source_type": "local_document_image",
+    "title": "ПОКАЗАНИЯ",
+    "page_url": null,
+    "alt_text": "",
+    "search_text": "ПОКАЗАНИЯ ПОКАЗАНИЯ.jpeg ПОКАЗАНИЯ Источник: ПОКАЗАНИЯ.jpeg Автоматическое распознавание изображения временно недоступно. Источник: ПОКАЗАНИЯ.jpeg | ПОКАЗАНИЯ.jpeg Тип: local_document Источник: ПОКАЗАНИЯ.jpeg Автоматическое распознавание изображения временно недоступно.",
+    "keywords": [
+      "показания",
+      "jpeg",
+      "источник",
+      "автоматическое",
+      "распознавание",
+      "изображения",
+      "временно",
+      "недоступно",
+      "тип",
+      "local",
+      "document"
+    ]
+  },
+  {
+    "knowledge_key": "doc__jpg.txt",
+    "image_path": "C:\\Users\\Home\\Desktop\\Уроки ПРОЕКТЫ дз\\PEm09\\Рабочий\\4-9\\data\\documents\\СПОРТ ПОКАЗАТЕЛИ.jpg",
+    "source_name": "СПОРТ ПОКАЗАТЕЛИ.jpg",
+    "source_type": "local_document_image",
+    "title": "СПОРТ ПОКАЗАТЕЛИ",
+    "page_url": null,
+    "alt_text": "",
+    "search_text": "СПОРТ ПОКАЗАТЕЛИ СПОРТ ПОКАЗАТЕЛИ.jpg СПОРТ ПОКАЗАТЕЛИ Источник: СПОРТ ПОКАЗАТЕЛИ.jpg Автоматическое распознавание изображения временно недоступно. Источник: СПОРТ ПОКАЗАТЕЛИ.jpg | СПОРТ ПОКАЗАТЕЛИ.jpg Тип: local_document Источник: СПОРТ ПОКАЗАТЕЛИ.jpg Автоматическое распознавание изображения временно недоступно.",
+    "keywords": [
+      "спорт",
+      "показатели",
+      "jpg",
+      "источник",
+      "автоматическое",
+      "распознавание",
+      "изображения",
+      "временно",
+      "недоступно",
+      "тип",
+      "local",
+      "document"
+    ]
+  }
+]
